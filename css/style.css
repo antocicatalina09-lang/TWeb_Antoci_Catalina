@@ -1,0 +1,485 @@
+/* Reset simplu */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Stil general */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: url("../photo/fundal_1.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: rgba(255, 102, 178, 0.9);
+  backdrop-filter: blur(5px);
+  color: white;
+  padding: 13px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.logo-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  padding: 4px;
+  background-color: white;
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Navigație */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 15px;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.nav-menu li a:hover {
+  background-color: white;
+  color: #ff66b2;
+}
+
+/* Main */
+.intro-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+  background-color: rgba(255,255,255,0.85);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  max-width: 1000px;
+  margin: 40px auto;
+}
+.intro-text h1 {
+  color: #ff66b2;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+.intro-text p {
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+.intro-image img {
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.btn-hero {
+  background: linear-gradient(135deg, #ff66b2, #ff99cc);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn-hero:hover {
+  background: #e0559a;
+  transform: scale(1.05);
+}
+
+
+main h2 {
+  text-align: center;
+  color: #ff66b2;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.help-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.help-card {
+  background-color: rgba(255, 255, 255, 0.9); /* alb semi-transparent */
+  border-radius: 12px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.help-card:hover {
+  transform: translateY(-5px);
+}
+
+.help-card h3 {
+  color: #ff66b2;
+  margin-bottom: 15px;
+}
+
+.help-card p {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+/* Carduri Animale */
+.animal-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 40px;
+}
+.help-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+  background-color: rgba(255,255,255,0.85); /* fundal alb semi-transparent */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+.help-text {
+  flex: 1;
+}
+
+.help-text h2 {
+  color: #ff66b2;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.help-text p {
+  color: #333;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.help-image img {
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+  .help-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .help-image img {
+    margin-top: 20px;
+  }
+}
+
+.animal-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.animal-card:hover {
+  transform: translateY(-8px);
+}
+
+.animal-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.btn-card {
+  display: inline-block;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #ff66b2, #ff99cc);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-card:hover {
+  background: #e0559a;
+}
+
+/* Buton principal */
+.btn-hero {
+  background: white;
+  color: #ff66b2;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background: #ffe6f0;
+  transform: scale(1.05);
+}
+
+/* Formular contact */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form button {
+  background-color: #ff66b2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #e0559a;
+}
+
+/* Footer */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(51, 51, 51, 0.9);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.text-box {
+  background-color: rgba(255, 255, 255, 0.85); /* alb semi-transparent */
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* umbră subtilă */
+  max-width: 800px;
+  margin: 30px auto;
+}
+
+.text-box h2 {
+  color: #ff66b2;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.text-box p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+.animal-section {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.animal-section h2 {
+  color: #ff66b2;
+  margin-bottom: 25px;
+  font-size: 2rem;
+}
+
+.animal-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.animal-card {
+  background-color: rgba(255, 255, 255, 0.85); /* alb semi-transparent */
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.animal-card:hover {
+  transform: translateY(-5px);
+}
+
+.animal-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.animal-card h3 {
+  color: #333;
+  font-size: 1.2rem;
+}
+.table-header {
+  text-align: center;          /* centrează textul */
+  margin-bottom: 25px;         /* spațiu între text și tabel */
+  background-color: rgba(255,255,255,0.85); /* fundal alb semi-transparent */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);   /* umbră subtilă */
+}
+
+.table-header h2 {
+  color: #ff66b2;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.table-header p {
+  color: #333;
+  font-size: 1.1rem;
+}
+.animal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background-color: rgba(255, 255, 255, 0.9); /* alb semi-transparent */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.animal-table th, .animal-table td {
+  padding: 15px;
+  text-align: center;
+}
+
+.animal-table th {
+  background: linear-gradient(135deg, #ff66b2, #ff99cc);
+  color: white;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.animal-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.animal-table tr:hover {
+  background-color: #ffe6f0;
+  transition: background-color 0.3s ease;
+}
+
+.animal-table img {
+  width: 100px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.contact-box {
+  background-color: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 40px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.contact-box h2 {
+  color: #ff66b2;
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+.contact-box p {
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+form input:focus, form textarea:focus {
+  border-color: #ff66b2;
+  outline: none;
+  box-shadow: 0 0 6px rgba(255,102,178,0.4);
+}
+
+form button {
+  background: linear-gradient(135deg, #ff66b2, #ff99cc);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #e0559a;
+  transform: scale(1.05);
+}
