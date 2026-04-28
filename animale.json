@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nume": "Hitler",
+    "tip": "caine",
+    "imagine": "photo/poza_5.jpg",
+    "descriere": "Cățel jucăuș și energic, adoră plimbările lungi."
+  },
+  {
+    "id": 2,
+    "nume": "Suzana",
+    "tip": "pisica",
+    "imagine": "photo/poza_6.jpg",
+    "descriere": "Pisică frumoasă și afectuoasă."
+  },
+  {
+    "id": 3,
+    "nume": "Marusic",
+    "tip": "pisica",
+    "imagine": "photo/poza_7.jpg",
+    "descriere": "Pisicuță mică și prietenoasă, adoră compania oamenilor."
+  },
+  {
+    "id": 4,
+    "nume": "Sonea",
+    "tip": "pisica",
+    "imagine": "photo/poza_9.jpg",
+    "descriere": "Pisică frumoasă și afectuoasă."
+  },
+  {
+    "id": 5,
+    "nume": "Alehandro",
+    "tip": "caine",
+    "imagine": "photo/poza_2.jpg",
+    "descriere": "Cățel prietenos, perfect pentru familii cu copii."
+  }
+]
